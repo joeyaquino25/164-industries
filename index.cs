@@ -1,0 +1,96 @@
+:root {
+      --brand-green: #093D09;
+      --brand-dark: #0a2740;
+      --brand-orange: #B05E00;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+    }
+
+    .navbar {
+      background: rgba(10, 39, 64, 0.96);
+    }
+
+    .navbar-brand,
+    .nav-link,
+    .footer-link {
+      color: #fff !important;
+    }
+
+    #hero {
+      background:
+        linear-gradient(rgba(10, 39, 64, 0.75), rgba(11, 95, 165, 0.72)),
+        url('./images/landing.png') center/cover no-repeat;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      color: white;
+    }
+
+    .section-title {
+      color: var(--brand-dark);
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-subtitle {
+      color: #4b5563;
+      max-width: 760px;
+      margin: 0 auto 2rem;
+    }
+
+    .feature-card,
+    .stat-card,
+    .contact-card {
+      border: 0;
+      border-radius: 1rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      height: 100%;
+    }
+
+    .feature-icon {
+      width: 56px;
+      height: 56px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--brand-light);
+      color: var(--brand-blue);
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .bg-soft {
+      background: var(--brand-light);
+    }
+
+    .cta-section {
+      background: linear-gradient(135deg, var(--brand-dark), var(--brand-blue));
+      color: white;
+      border-radius: 1.5rem;
+    }
+
+    footer {
+      background: var(--brand-dark);
+      color: #dbe7f3;
+    }
+
+    .footer-title {
+      color: white;
+      font-weight: 700;
+    }
+
+    @media (max-width: 767.98px) {
+      .hero {
+        min-height: 78vh;
+        text-align: center;
+      }
+
+      .hero .btn {
+        width: 100%;
+      }
+    }
